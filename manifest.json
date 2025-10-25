@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Buff 台幣價格顯示器",
+  "version": "1.0",
+  "description": "在 Buff 上顯示物品的台幣價格。",
+  "host_permissions": [
+    "https://buff.163.com/*",
+    "https://api.exchangerate.host/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://buff.163.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
